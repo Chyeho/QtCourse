@@ -14,6 +14,7 @@
 #include <QMessageBox>
 #include <QJsonDocument>
 #include <QJsonArray>
+#include <QTimer>
 
 static const quint16 SERVER_PORT = 8888;
 
@@ -29,8 +30,10 @@ static const char *APP_STYLE =
     "QGroupBox{background:#ffffff;border:1px solid #d5dedc;border-radius:10px;"
     "margin-top:12px;font-size:14px;color:#2c3e50;}";
 
-ClientWindow::ClientWindow(QWidget *parent)
-    : QMainWindow(parent), m_socket(nullptr)
+ClientWindow::ClientWindow(const QString &ip, const QString &nick,
+                           const QString &firstMsg, QWidget *parent)
+    : QMainWindow(parent), m_socket(nullptr),
+      m_pendingIp(ip), m_pendingFirstMsg(firstMsg)
 {
     setWindowTitle("程迪宏的聊天室");
     resize(760, 540);
@@ -49,6 +52,14 @@ ClientWindow::ClientWindow(QWidget *parent)
     setupChatPage();
 
     setStyleSheet(APP_STYLE);
+
+    // 命令行演示参数：自动填充并登录（不影响正常双击启动流程）
+    if (!nick.isEmpty()) {
+        if (!m_pendingIp.isEmpty())
+            m_ipEdit->setText(m_pendingIp);
+        m_nameEdit->setText(nick);
+        QTimer::singleShot(300, this, &ClientWindow::onLogin);
+    }
 }
 
 QLabel *ClientWindow::createBanner()
@@ -168,6 +179,17 @@ void ClientWindow::onConnected()
     obj["username"] = m_username;
     sendJson(obj);
     m_stack->setCurrentIndex(1);
+
+    if (!m_pendingFirstMsg.isEmpty()) {
+        const QString firstMsg = m_pendingFirstMsg;
+        m_pendingFirstMsg.clear();
+        QTimer::singleShot(300, this, [this, firstMsg] {
+            QJsonObject msg;
+            msg["type"] = "message";
+            msg["text"] = firstMsg;
+            sendJson(msg);
+        });
+    }
 }
 
 void ClientWindow::onSend()

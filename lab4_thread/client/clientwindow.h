@@ -4,6 +4,7 @@
 #include <QMainWindow>
 #include <QJsonObject>
 #include <QAbstractSocket>
+#include <QString>
 
 class QTcpSocket;
 class QStackedWidget;
@@ -17,7 +18,10 @@ class ClientWindow : public QMainWindow
 {
     Q_OBJECT
 public:
-    explicit ClientWindow(QWidget *parent = nullptr);
+    explicit ClientWindow(const QString &ip = QString(),
+                          const QString &nick = QString(),
+                          const QString &firstMsg = QString(),
+                          QWidget *parent = nullptr);
 
 private slots:
     void onLogin();                 // 点击“登录聊天室”
@@ -31,6 +35,9 @@ private slots:
 private:
     QTcpSocket *m_socket;
     QString m_username;
+
+    QString m_pendingIp;
+    QString m_pendingFirstMsg;
 
     QStackedWidget *m_stack;
     QLineEdit  *m_ipEdit;
