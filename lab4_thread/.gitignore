@@ -66,6 +66,10 @@ CMakeLists.txt.user*
 *.Debug
 *.Release
 
+# In-tree build output
+release/
+debug/
+
 # Python byte code
 *.pyc
 
