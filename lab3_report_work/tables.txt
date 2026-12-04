@@ -1,0 +1,170 @@
+# Dimension 5: table structure
+source: D:\soft\qt\qt6\projects\QtCourse\lab3_report_work\SOURCE.docx
+location_base: /word/document.xml/w:body/
+syntax: [T<n>] starts a table, [R<n>] a row, and [C<n>] a cell; listed defaults apply when omitted; null means unset/inherited.
+layout: layout_type reports the direct OOXML declaration: floating (w:tblpPr present), inline (absent), or unknown (not extracted). Word may ignore this declaration when rendering. positioning preserves the original w:tblpPr attribute values. For tblpX, tblpY and *FromText, unitless integers are in twips. Values with a unit suffix use that unit. overlap is the literal w:tblOverlap/@w:val.
+table_defaults: borders=w:tblBorders(w:top(w:val="single",w:color="auto",w:sz="4",w:space="0"),w:left(w:val="single",w:color="auto",w:sz="4",w:space="0"),w:bottom(w:val="single",w:color="auto",w:sz="4",w:space="0"),w:right(w:val="single",w:color="auto",w:sz="4",w:space="0"),w:insideH(w:val="single",w:color="auto",w:sz="4",w:space="0"),w:insideV(w:val="single",w:color="auto",w:sz="4",w:space="0")), cell_margin=w:tblCellMar(w:top(w:w="0",w:type="dxa"),w:left(w:w="108",w:type="dxa"),w:bottom(w:w="0",w:type="dxa"),w:right(w:w="108",w:type="dxa")), grid=[{"w":"2016"},{"w":"1772"},{"w":"1489"},{"w":"1630"},{"w":"1559"},{"w":"1945"}], nesting_level=0, part="word/document.xml", section_index=1, style="10", width={"w":"0","type":"auto"}
+row_defaults: none
+cell_defaults: paragraphs=1, valign="center"
+definitions: @v1 cell.width={"w":"2016","type":"dxa"}; @v2 cell.width={"w":"4891","type":"dxa"}; @v3 cell.width={"w":"1559","type":"dxa"}; @v4 cell.width={"w":"1945","type":"dxa"}; @v5 cell.width={"w":"1772","type":"dxa"}; @v6 cell.width={"w":"1489","type":"dxa"}; @v7 cell.width={"w":"1630","type":"dxa"}
+text_policy: full text is emitted without truncation.
+omitted: record_type=table; repeated defaults; table text because it is the ordered concatenation of cell text; raw table XML.
+normalized: loc is relative to location_base; @v references definitions; border and margin XML are losslessly compacted by tag and attributes.
+
+[T1 loc=4 layout_type=inline]
+
+[R1 height={"val":"765","hRule":"atLeast"}]
+[C1 width=@v1]
+实验名称
+[C2 width=@v2 colspan="3"]
+QtSQL数据库模块与View-Model结构的使用
+[C3 width=@v3]
+实验序号
+[C4 width=@v4]
+三
+
+[R2 height={"val":"623","hRule":"atLeast"}]
+[C1 width=@v1]
+姓   名
+[C2 width=@v5]
+<empty/>
+[C3 width=@v6]
+学    号
+[C4 width=@v7]
+<empty/>
+[C5 width=@v3]
+班    级
+[C6 width=@v4]
+<empty/>
+
+[R3 height={"val":"603","hRule":"atLeast"}]
+[C1 width=@v1]
+实验地点
+[C2 width=@v5]
+<empty/>
+[C3 width=@v6]
+实验日期
+[C4 width=@v7]
+<empty/>
+[C5 width=@v3]
+指导老师
+[C6 width=@v4]
+<empty/>
+
+[R4 height={"val":"952","hRule":"atLeast"}]
+[C1 width=@v1]
+教师评语
+[C2 width=@v2 colspan="3"]
+<empty/>
+[C3 width=@v3]
+实验成绩
+[C4 width=@v4]
+<empty/>
+
+[R5 height={"val":"7673","hRule":"atLeast"}]
+[C1 paragraphs=125 width={"w":"10411","type":"dxa"} colspan="6" valign=null]
+实验目标：
+理解View/Model编程框架，了解QStackedWidget的使用技巧
+掌握Qt SQL数据库模块的使用，会使用数据库模块进行数据库的连接、查询等操作
+掌握TableView等视图组件的使用，会使用自定义代理完成数据的编辑功能
+进一步熟悉工具栏的定制，会采用代码化方法添加控件
+掌握利用QSqlQuery模块实现通用查询的功能
+能够合理使用AI Coding工具辅助数据库与View/Model程序开发，并能通过数据验证、异常测试和代码分析判断生成方案是否正确。
+实验条件：
+系统要求：Windows 64位 或者 Mac OS 或者Linux均可
+软件条件：Qt 6.7.3，Git
+参考资料：
+教材第11章示例
+https://blog.csdn.net/liang19890820/article/details/51614346
+https://stackoverflow.com/questions/1008019/c-singleton-design-pattern 
+- https://github.com/Tsunaou/Student-Management-System-Qt 
+- https://github.com/aliemre/book-manager 
+实验内容：
+设计并实现一个简单的医院诊疗系统用户信息管理应用。具体要求如下：
+采用MVC模式实现数据处理和界面功能的分离
+支持用户登录检测
+支持患者信息列表显示和查询操作，可以增加，删除，修改用户记录。
+需要在界面的某个位置添加开发者的学号和姓名信息
+支持医生信息管理和科室信息管理（选做）
+支持用户操作记录数据保存和查询(选做)
+界面设计可以参考（请自行对界面进行优化）：
+
+
+参考数据库设计（请将字段调整至合适的大小）：
+
+任务完成度与AI辅助开发要求：
+在完成原有功能的基础上，加强数据完整性和操作闭环：数据库连接失败应有明确提示；登录应区分正确与错误凭据；新增记录应检查必要字段；修改后TableView应正确刷新；删除操作应进行确认；查询无结果时界面状态应合理；连续执行增、删、改、查后数据库内容与界面显示应保持一致。
+本实验允许使用ChatGPT、DeepSeek、Claude、GitHub Copilot、通义灵码等AI工具。AI可以辅助生成SQL、数据库访问代码、Model/View绑定及错误排查，但学生必须理解数据流向，并对数据库实际结果进行验证。
+实验报告选择1个有代表性的AI辅助过程，简要记录“问题→提示词→AI方案→运行/数据验证→发现的问题→自己的修改”，不要求粘贴完整对话。
+除功能截图外，至少选择3个数据或异常场景进行测试，例如重复/缺失数据、查询无结果、数据库连接失败、修改后刷新、删除确认等，并给出验证结果。
+实验步骤及结果： 
+设计数据库，利用给出的数据表结构，在Navicat中设计数据库表
+主要代码：
+
+运行结果截图：
+
+设计初步UI
+主要代码：
+
+运行结果截图：
+
+实现界面切换
+主要代码：
+
+运行结果截图：
+
+
+
+添加数据库支持
+主要代码：
+
+运行结果截图：
+
+实现登录控制
+主要代码：
+
+运行结果截图：
+
+实现患者信息列表显示，查询，删除操作
+主要代码：
+
+运行结果截图：
+
+
+
+
+实现患者信息的添加和修改
+主要代码：
+
+运行结果截图：
+
+
+
+
+AI辅助过程：
+问题：
+
+提示词：
+
+AI方案：
+
+运行/数据验证：
+
+发现的问题：
+
+自己的修改：
+3个数据或异常场景测试：
+查询无结果：查询无结果会报出提示，不会崩溃报错。
+
+数据库连接失败：数据库连接失败时会报出提示，不会莫名其妙崩溃，数据库服务正常且账号密码等相关内容无误即可正常使用系统。
+
+
+删除确认：删除时会提示是否确认。
+
+
+Github日志：
+提交github上与实验3相关日志
+测试结果：
+录制测试视频，以附件形式提交到作业系统。视频应连续演示登录、患者信息查询、新增、修改、删除及界面刷新，并至少演示1个异常或边界场景；应能够看到操作前后数据库或视图数据的变化，同时简要展示Git提交历史。
+实验总结：
+出错分析，如何解决的，本次实验总结。结合AI辅助开发过程，说明AI生成的数据库访问或View/Model代码如何被验证，重点总结数据一致性、异常处理和自己完成的修改。
