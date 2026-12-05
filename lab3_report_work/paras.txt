@@ -1,0 +1,456 @@
+# Dimension 2: paragraph layout
+source: D:\soft\qt\qt6\projects\QtCourse\lab3_report_work\SOURCE.docx
+location_base: /word/document.xml/w:body/
+syntax: [P<n> ...] starts a paragraph; listed defaults apply when omitted; other missing attributes are unset/inherited; null overrides a default with unset/inherited.
+defaults: part="word/document.xml", spacing={"line":"480","lineRule":"auto"}, style="25"
+definitions: @v1 spacing={"line":"240","lineRule":"atLeast"}; @v2 spacing={"line":"440","lineRule":"exact"}; @v3 numbering={"num_id":"1","level":"0"}; @v4 numbering={"num_id":"2","level":"1"}; @v5 spacing={"line":"360","lineRule":"auto"}; @v6 indent={"left":"460","leftChars":"219"}; @v7 numbering={"num_id":"3","level":"0"}; @v8 numbering={"num_id":"4","level":"0"}; @v9 indent={"firstLine":"399","firstLineChars":"190"}; @v10 indent={"left":"886","firstLineChars":"0"}; @v11 numbering={"num_id":"5","level":"0"}; @v12 indent={"left":"1620","leftChars":"0","hanging":"420","firstLineChars":"0"}; @v13 numbering={"num_id":"5","level":"1"}; @v14 indent={"left":"0","leftChars":"0","firstLine":"0","firstLineChars":"0"}; @v15 indent={"left":"880","firstLineChars":"0"}; @v16 numbering={"num_id":"0","level":"0"}
+text_policy: full text is emitted without truncation.
+omitted: record_type=paragraph; repeated default values; xpath because it equals location; raw XML.
+normalized: loc is body[/row/cell/block] indexes relative to location_base; @v references definitions; line_spacing duplicates spacing.line; border XML is losslessly compacted by tag and attributes.
+
+[P1 section=1 loc=1 style="7" indent={"firstLine":"420"} spacing=@v1]
+东莞理工学院计算机科学与技术学院
+
+[P2 section=1 loc=2 align="center" spacing=@v1 style=null]
+实验报告模板
+
+[P3 section=1 loc=3 align="left" indent={"right":"320","firstLine":"240","firstLineChars":"100"} style=null spacing=null]
+课程名称：Qt应用程序开发                                         学期：2026年秋季
+
+[P4 section=1 table=1 row=1 cell=1 loc=4/1/1/2 align="center" spacing=@v2 style=null]
+实验名称
+
+[P5 section=1 table=1 row=1 cell=2 loc=4/1/2/2 align="center" spacing=@v2 style=null]
+QtSQL数据库模块与View-Model结构的使用
+
+[P6 section=1 table=1 row=1 cell=3 loc=4/1/3/2 align="center" spacing=@v2 style=null]
+实验序号
+
+[P7 section=1 table=1 row=1 cell=4 loc=4/1/4/2 align="center" spacing=@v2 style=null]
+三
+
+[P8 section=1 table=1 row=2 cell=1 loc=4/2/1/2 align="center" spacing=@v2 style=null]
+姓   名
+
+[P9 section=1 table=1 row=2 cell=2 loc=4/2/2/2 align="center" spacing=@v2 style=null]
+<empty/>
+
+[P10 section=1 table=1 row=2 cell=3 loc=4/2/3/2 align="center" spacing=@v2 style=null]
+学    号
+
+[P11 section=1 table=1 row=2 cell=4 loc=4/2/4/2 align="center" spacing=@v2 style=null]
+<empty/>
+
+[P12 section=1 table=1 row=2 cell=5 loc=4/2/5/2 align="center" spacing=@v2 style=null]
+班    级
+
+[P13 section=1 table=1 row=2 cell=6 loc=4/2/6/2 align="center" spacing=@v2 style=null]
+<empty/>
+
+[P14 section=1 table=1 row=3 cell=1 loc=4/3/1/2 align="center" spacing=@v2 style=null]
+实验地点
+
+[P15 section=1 table=1 row=3 cell=2 loc=4/3/2/2 align="center" spacing=@v2 style=null]
+<empty/>
+
+[P16 section=1 table=1 row=3 cell=3 loc=4/3/3/2 align="center" spacing=@v2 style=null]
+实验日期
+
+[P17 section=1 table=1 row=3 cell=4 loc=4/3/4/2 align="center" spacing=@v2 style=null]
+<empty/>
+
+[P18 section=1 table=1 row=3 cell=5 loc=4/3/5/2 align="center" spacing=@v2 style=null]
+指导老师
+
+[P19 section=1 table=1 row=3 cell=6 loc=4/3/6/2 align="center" spacing=@v2 style=null]
+<empty/>
+
+[P20 section=1 table=1 row=4 cell=1 loc=4/4/1/2 align="center" spacing=@v2 style=null]
+教师评语
+
+[P21 section=1 table=1 row=4 cell=2 loc=4/4/2/2 align="center" spacing=@v2 style=null]
+<empty/>
+
+[P22 section=1 table=1 row=4 cell=3 loc=4/4/3/2 align="center" spacing=@v2 style=null]
+实验成绩
+
+[P23 section=1 table=1 row=4 cell=4 loc=4/4/4/2 align="center" spacing=@v2 style=null]
+<empty/>
+
+[P24 section=1 table=1 row=5 cell=1 loc=4/5/1/2 numbering=@v3 style=null]
+实验目标：
+
+[P25 section=1 table=1 row=5 cell=1 loc=4/5/1/3 numbering=@v4 style=null]
+理解View/Model编程框架，了解QStackedWidget的使用技巧
+
+[P26 section=1 table=1 row=5 cell=1 loc=4/5/1/4 numbering=@v4 style=null]
+掌握Qt SQL数据库模块的使用，会使用数据库模块进行数据库的连接、查询等操作
+
+[P27 section=1 table=1 row=5 cell=1 loc=4/5/1/5 numbering=@v4 style=null]
+掌握TableView等视图组件的使用，会使用自定义代理完成数据的编辑功能
+
+[P28 section=1 table=1 row=5 cell=1 loc=4/5/1/6 numbering=@v4 style=null]
+进一步熟悉工具栏的定制，会采用代码化方法添加控件
+
+[P29 section=1 table=1 row=5 cell=1 loc=4/5/1/7 numbering=@v4 style=null]
+掌握利用QSqlQuery模块实现通用查询的功能
+
+[P30 section=1 table=1 row=5 cell=1 loc=4/5/1/8 numbering=@v4 style=null]
+能够合理使用AI Coding工具辅助数据库与View/Model程序开发，并能通过数据验证、异常测试和代码分析判断生成方案是否正确。
+
+[P31 section=1 table=1 row=5 cell=1 loc=4/5/1/9 numbering=@v3 style=null]
+实验条件：
+
+[P32 section=1 table=1 row=5 cell=1 loc=4/5/1/10 indent={"left":"480"} spacing=@v5 style=null]
+系统要求：Windows 64位 或者 Mac OS 或者Linux均可
+
+[P33 section=1 table=1 row=5 cell=1 loc=4/5/1/11 align="left" indent=@v6 spacing=@v5 widow=true style=null]
+软件条件：Qt 6.7.3，Git
+
+[P34 section=1 table=1 row=5 cell=1 loc=4/5/1/12 align="left" indent=@v6 spacing=@v5 widow=true style=null]
+参考资料：
+
+[P35 section=1 table=1 row=5 cell=1 loc=4/5/1/13 align="left" indent={"firstLineChars":"0"} spacing=@v5 widow=true numbering=@v7]
+教材第11章示例
+
+[P36 section=1 table=1 row=5 cell=1 loc=4/5/1/14 align="left" indent={"firstLineChars":"0"} spacing=@v5 widow=true numbering=@v7 special=[{"tag":"w:fldChar","attrs":{"w:fldCharType":"begin"},"location":"/w:document/w:body/w:tbl/w:tr[5]/w:tc/w:p[13]/w:r[1]/w:fldChar"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:tbl/w:tr[5]/w:tc/w:p[13]/w:r[2]/w:instrText"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"separate"},"location":"/w:document/w:body/w:tbl/w:tr[5]/w:tc/w:p[13]/w:r[3]/w:fldChar"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"end"},"location":"/w:document/w:body/w:tbl/w:tr[5]/w:tc/w:p[13]/w:r[5]/w:fldChar"}]]
+https://blog.csdn.net/liang19890820/article/details/51614346
+
+[P37 section=1 table=1 row=5 cell=1 loc=4/5/1/15 align="left" indent={"firstLineChars":"0"} spacing=@v5 widow=true numbering=@v7 special=[{"tag":"w:fldChar","attrs":{"w:fldCharType":"begin"},"location":"/w:document/w:body/w:tbl/w:tr[5]/w:tc/w:p[14]/w:r[1]/w:fldChar"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:tbl/w:tr[5]/w:tc/w:p[14]/w:r[2]/w:instrText"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"separate"},"location":"/w:document/w:body/w:tbl/w:tr[5]/w:tc/w:p[14]/w:r[3]/w:fldChar"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"end"},"location":"/w:document/w:body/w:tbl/w:tr[5]/w:tc/w:p[14]/w:r[5]/w:fldChar"}]]
+https://stackoverflow.com/questions/1008019/c-singleton-design-pattern 
+
+[P38 section=1 table=1 row=5 cell=1 loc=4/5/1/16 align="left" indent={"firstLineChars":"0"} spacing=@v5 widow=true numbering=@v7 special=[{"tag":"w:fldChar","attrs":{"w:fldCharType":"begin"},"location":"/w:document/w:body/w:tbl/w:tr[5]/w:tc/w:p[15]/w:r[2]/w:fldChar"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:tbl/w:tr[5]/w:tc/w:p[15]/w:r[3]/w:instrText"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"separate"},"location":"/w:document/w:body/w:tbl/w:tr[5]/w:tc/w:p[15]/w:r[4]/w:fldChar"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"end"},"location":"/w:document/w:body/w:tbl/w:tr[5]/w:tc/w:p[15]/w:r[6]/w:fldChar"}]]
+- https://github.com/Tsunaou/Student-Management-System-Qt 
+
+[P39 section=1 table=1 row=5 cell=1 loc=4/5/1/17 align="left" indent={"firstLineChars":"0"} spacing=@v5 widow=true numbering=@v7 special=[{"tag":"w:fldChar","attrs":{"w:fldCharType":"begin"},"location":"/w:document/w:body/w:tbl/w:tr[5]/w:tc/w:p[16]/w:r[2]/w:fldChar"},{"tag":"w:instrText","attrs":{"space":"preserve"},"location":"/w:document/w:body/w:tbl/w:tr[5]/w:tc/w:p[16]/w:r[3]/w:instrText"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"separate"},"location":"/w:document/w:body/w:tbl/w:tr[5]/w:tc/w:p[16]/w:r[4]/w:fldChar"},{"tag":"w:fldChar","attrs":{"w:fldCharType":"end"},"location":"/w:document/w:body/w:tbl/w:tr[5]/w:tc/w:p[16]/w:r[6]/w:fldChar"}]]
+- https://github.com/aliemre/book-manager 
+
+[P40 section=1 table=1 row=5 cell=1 loc=4/5/1/18 align="left" indent={"firstLineChars":"0"} widow=true numbering=@v3]
+实验内容：
+
+[P41 section=1 table=1 row=5 cell=1 loc=4/5/1/19 indent={"left":"480"} style=null]
+设计并实现一个简单的医院诊疗系统用户信息管理应用。具体要求如下：
+
+[P42 section=1 table=1 row=5 cell=1 loc=4/5/1/20 indent={"firstLineChars":"0"} numbering=@v8]
+采用MVC模式实现数据处理和界面功能的分离
+
+[P43 section=1 table=1 row=5 cell=1 loc=4/5/1/21 indent={"firstLineChars":"0"} numbering=@v8]
+支持用户登录检测
+
+[P44 section=1 table=1 row=5 cell=1 loc=4/5/1/22 indent={"firstLineChars":"0"} numbering=@v8]
+支持患者信息列表显示和查询操作，可以增加，删除，修改用户记录。
+
+[P45 section=1 table=1 row=5 cell=1 loc=4/5/1/23 indent={"firstLineChars":"0"} numbering=@v8]
+需要在界面的某个位置添加开发者的学号和姓名信息
+
+[P46 section=1 table=1 row=5 cell=1 loc=4/5/1/24 indent={"firstLineChars":"0"} numbering=@v8]
+支持医生信息管理和科室信息管理（选做）
+
+[P47 section=1 table=1 row=5 cell=1 loc=4/5/1/25 indent={"firstLineChars":"0"} numbering=@v8]
+支持用户操作记录数据保存和查询(选做)
+
+[P48 section=1 table=1 row=5 cell=1 loc=4/5/1/26 align="left" indent={"firstLine":"456","firstLineChars":"190"} style=null]
+界面设计可以参考（请自行对界面进行优化）：
+
+[P49 section=1 table=1 row=5 cell=1 loc=4/5/1/27 align="left" indent=@v9 special=[{"tag":"w:drawing","location":"/w:document/w:body/w:tbl/w:tr[5]/w:tc/w:p[26]/w:r[1]/w:drawing"},{"tag":"w:drawing","location":"/w:document/w:body/w:tbl/w:tr[5]/w:tc/w:p[26]/w:r[2]/w:drawing"}] style=null]
+<empty/>
+
+[P50 section=1 table=1 row=5 cell=1 loc=4/5/1/28 align="left" indent=@v9 special=[{"tag":"w:drawing","location":"/w:document/w:body/w:tbl/w:tr[5]/w:tc/w:p[27]/w:r[1]/w:drawing"},{"tag":"w:drawing","location":"/w:document/w:body/w:tbl/w:tr[5]/w:tc/w:p[27]/w:r[2]/w:drawing"}] style=null]
+<empty/>
+
+[P51 section=1 table=1 row=5 cell=1 loc=4/5/1/29 align="left" style=null]
+参考数据库设计（请将字段调整至合适的大小）：
+
+[P52 section=1 table=1 row=5 cell=1 loc=4/5/1/30 align="center" special=[{"tag":"w:drawing","location":"/w:document/w:body/w:tbl/w:tr[5]/w:tc/w:p[29]/w:r/w:drawing"}] style=null]
+<empty/>
+
+[P53 section=1 table=1 row=5 cell=1 loc=4/5/1/31 align="center" style=null]
+任务完成度与AI辅助开发要求：
+
+[P54 section=1 table=1 row=5 cell=1 loc=4/5/1/32 align="left" style=null]
+在完成原有功能的基础上，加强数据完整性和操作闭环：数据库连接失败应有明确提示；登录应区分正确与错误凭据；新增记录应检查必要字段；修改后TableView应正确刷新；删除操作应进行确认；查询无结果时界面状态应合理；连续执行增、删、改、查后数据库内容与界面显示应保持一致。
+
+[P55 section=1 table=1 row=5 cell=1 loc=4/5/1/33 align="left" style=null]
+本实验允许使用ChatGPT、DeepSeek、Claude、GitHub Copilot、通义灵码等AI工具。AI可以辅助生成SQL、数据库访问代码、Model/View绑定及错误排查，但学生必须理解数据流向，并对数据库实际结果进行验证。
+
+[P56 section=1 table=1 row=5 cell=1 loc=4/5/1/34 align="left" style=null]
+实验报告选择1个有代表性的AI辅助过程，简要记录“问题→提示词→AI方案→运行/数据验证→发现的问题→自己的修改”，不要求粘贴完整对话。
+
+[P57 section=1 table=1 row=5 cell=1 loc=4/5/1/35 align="left" style=null]
+除功能截图外，至少选择3个数据或异常场景进行测试，例如重复/缺失数据、查询无结果、数据库连接失败、修改后刷新、删除确认等，并给出验证结果。
+
+[P58 section=1 table=1 row=5 cell=1 loc=4/5/1/36 numbering=@v3 style=null]
+实验步骤及结果： 
+
+[P59 section=1 table=1 row=5 cell=1 loc=4/5/1/37 indent=@v10 numbering=@v11]
+设计数据库，利用给出的数据表结构，在Navicat中设计数据库表
+
+[P60 section=1 table=1 row=5 cell=1 loc=4/5/1/38 indent=@v12 numbering=@v13]
+主要代码：
+
+[P61 section=1 table=1 row=5 cell=1 loc=4/5/1/39 align="both" widow=false numbering={"num_id":"0"}]
+<empty/>
+
+[P62 section=1 table=1 row=5 cell=1 loc=4/5/1/40 indent=@v12 numbering=@v13]
+运行结果截图：
+
+[P63 section=1 table=1 row=5 cell=1 loc=4/5/1/41 align="center" indent=@v14 special=[{"tag":"w:drawing","location":"/w:document/w:body/w:tbl/w:tr[5]/w:tc/w:p[40]/w:r/w:drawing"}]]
+<empty/>
+
+[P64 section=1 table=1 row=5 cell=1 loc=4/5/1/42 indent=@v15 numbering=@v11]
+设计初步UI
+
+[P65 section=1 table=1 row=5 cell=1 loc=4/5/1/43 indent=@v12 numbering=@v13]
+主要代码：
+
+[P66 section=1 table=1 row=5 cell=1 loc=4/5/1/44 align="both" widow=false numbering=@v16]
+<empty/>
+
+[P67 section=1 table=1 row=5 cell=1 loc=4/5/1/45 indent=@v12 numbering=@v13]
+运行结果截图：
+
+[P68 section=1 table=1 row=5 cell=1 loc=4/5/1/46 indent=@v14 special=[{"tag":"w:drawing","location":"/w:document/w:body/w:tbl/w:tr[5]/w:tc/w:p[45]/w:r/w:drawing"}]]
+<empty/>
+
+[P69 section=1 table=1 row=5 cell=1 loc=4/5/1/47 indent=@v15 numbering=@v11]
+实现界面切换
+
+[P70 section=1 table=1 row=5 cell=1 loc=4/5/1/48 indent=@v12 numbering=@v13]
+主要代码：
+
+[P71 section=1 table=1 row=5 cell=1 loc=4/5/1/49 align="both" widow=false numbering=@v16]
+<empty/>
+
+[P72 section=1 table=1 row=5 cell=1 loc=4/5/1/50 indent=@v12 numbering=@v13]
+运行结果截图：
+
+[P73 section=1 table=1 row=5 cell=1 loc=4/5/1/51 indent=@v14 special=[{"tag":"w:drawing","location":"/w:document/w:body/w:tbl/w:tr[5]/w:tc/w:p[50]/w:r/w:drawing"}]]
+<empty/>
+
+[P74 section=1 table=1 row=5 cell=1 loc=4/5/1/52 indent=@v14 special=[{"tag":"w:drawing","location":"/w:document/w:body/w:tbl/w:tr[5]/w:tc/w:p[51]/w:r/w:drawing"}]]
+<empty/>
+
+[P75 section=1 table=1 row=5 cell=1 loc=4/5/1/53 indent=@v14 special=[{"tag":"w:drawing","location":"/w:document/w:body/w:tbl/w:tr[5]/w:tc/w:p[52]/w:r/w:drawing"}]]
+<empty/>
+
+[P76 section=1 table=1 row=5 cell=1 loc=4/5/1/54 indent=@v15 numbering=@v11]
+添加数据库支持
+
+[P77 section=1 table=1 row=5 cell=1 loc=4/5/1/55 indent=@v12 numbering=@v13]
+主要代码：
+
+[P78 section=1 table=1 row=5 cell=1 loc=4/5/1/56 align="both" widow=false numbering=@v16]
+<empty/>
+
+[P79 section=1 table=1 row=5 cell=1 loc=4/5/1/57 indent=@v12 numbering=@v13]
+运行结果截图：
+
+[P80 section=1 table=1 row=5 cell=1 loc=4/5/1/58 indent=@v14]
+<empty/>
+
+[P81 section=1 table=1 row=5 cell=1 loc=4/5/1/59 indent=@v15 numbering=@v11]
+实现登录控制
+
+[P82 section=1 table=1 row=5 cell=1 loc=4/5/1/60 indent=@v12 numbering=@v13]
+主要代码：
+
+[P83 section=1 table=1 row=5 cell=1 loc=4/5/1/61 align="both" widow=false numbering=@v16]
+<empty/>
+
+[P84 section=1 table=1 row=5 cell=1 loc=4/5/1/62 indent=@v12 numbering=@v13]
+运行结果截图：
+
+[P85 section=1 table=1 row=5 cell=1 loc=4/5/1/63 indent=@v14 special=[{"tag":"w:drawing","location":"/w:document/w:body/w:tbl/w:tr[5]/w:tc/w:p[62]/w:r/w:drawing"}]]
+<empty/>
+
+[P86 section=1 table=1 row=5 cell=1 loc=4/5/1/64 indent=@v15 numbering=@v11]
+实现患者信息列表显示，查询，删除操作
+
+[P87 section=1 table=1 row=5 cell=1 loc=4/5/1/65 indent=@v12 numbering=@v13]
+主要代码：
+
+[P88 section=1 table=1 row=5 cell=1 loc=4/5/1/66 align="both" widow=false numbering=@v16]
+<empty/>
+
+[P89 section=1 table=1 row=5 cell=1 loc=4/5/1/67 indent=@v12 numbering=@v13]
+运行结果截图：
+
+[P90 section=1 table=1 row=5 cell=1 loc=4/5/1/68 indent=@v14 special=[{"tag":"w:drawing","location":"/w:document/w:body/w:tbl/w:tr[5]/w:tc/w:p[67]/w:r/w:drawing"}]]
+<empty/>
+
+[P91 section=1 table=1 row=5 cell=1 loc=4/5/1/69 indent=@v14 special=[{"tag":"w:drawing","location":"/w:document/w:body/w:tbl/w:tr[5]/w:tc/w:p[68]/w:r/w:drawing"}]]
+<empty/>
+
+[P92 section=1 table=1 row=5 cell=1 loc=4/5/1/70 indent=@v14 special=[{"tag":"w:drawing","location":"/w:document/w:body/w:tbl/w:tr[5]/w:tc/w:p[69]/w:r/w:drawing"}]]
+<empty/>
+
+[P93 section=1 table=1 row=5 cell=1 loc=4/5/1/71 indent=@v14 special=[{"tag":"w:drawing","location":"/w:document/w:body/w:tbl/w:tr[5]/w:tc/w:p[70]/w:r/w:drawing"}]]
+<empty/>
+
+[P94 section=1 table=1 row=5 cell=1 loc=4/5/1/72 indent=@v10 numbering=@v11]
+实现患者信息的添加和修改
+
+[P95 section=1 table=1 row=5 cell=1 loc=4/5/1/73 indent=@v12 numbering=@v13]
+主要代码：
+
+[P96 section=1 table=1 row=5 cell=1 loc=4/5/1/74 align="both" widow=false numbering=@v16]
+<empty/>
+
+[P97 section=1 table=1 row=5 cell=1 loc=4/5/1/75 indent=@v12 numbering=@v13]
+运行结果截图：
+
+[P98 section=1 table=1 row=5 cell=1 loc=4/5/1/76 indent=@v14 special=[{"tag":"w:drawing","location":"/w:document/w:body/w:tbl/w:tr[5]/w:tc/w:p[75]/w:r/w:drawing"}]]
+<empty/>
+
+[P99 section=1 table=1 row=5 cell=1 loc=4/5/1/77 indent=@v14 special=[{"tag":"w:drawing","location":"/w:document/w:body/w:tbl/w:tr[5]/w:tc/w:p[76]/w:r/w:drawing"}]]
+<empty/>
+
+[P100 section=1 table=1 row=5 cell=1 loc=4/5/1/78 indent=@v14 special=[{"tag":"w:drawing","location":"/w:document/w:body/w:tbl/w:tr[5]/w:tc/w:p[77]/w:r/w:drawing"}]]
+<empty/>
+
+[P101 section=1 table=1 row=5 cell=1 loc=4/5/1/79 indent=@v14 special=[{"tag":"w:drawing","location":"/w:document/w:body/w:tbl/w:tr[5]/w:tc/w:p[78]/w:r/w:drawing"}]]
+<empty/>
+
+[P102 section=1 table=1 row=5 cell=1 loc=4/5/1/80 indent=@v10 numbering=@v11]
+AI辅助过程：
+
+[P103 section=1 table=1 row=5 cell=1 loc=4/5/1/81 indent=@v12 numbering=@v13]
+问题：
+
+[P104 section=1 table=1 row=5 cell=1 loc=4/5/1/82 align="both" widow=false numbering={"num_id":"0"}]
+<empty/>
+
+[P105 section=1 table=1 row=5 cell=1 loc=4/5/1/83 indent=@v12 numbering=@v13]
+提示词：
+
+[P106 section=1 table=1 row=5 cell=1 loc=4/5/1/84 align="both" widow=false numbering={"num_id":"0"}]
+<empty/>
+
+[P107 section=1 table=1 row=5 cell=1 loc=4/5/1/85 indent=@v12 numbering=@v13]
+AI方案：
+
+[P108 section=1 table=1 row=5 cell=1 loc=4/5/1/86 align="both" widow=false numbering={"num_id":"0"}]
+<empty/>
+
+[P109 section=1 table=1 row=5 cell=1 loc=4/5/1/87 indent=@v12 numbering=@v13]
+运行/数据验证：
+
+[P110 section=1 table=1 row=5 cell=1 loc=4/5/1/88 align="both" widow=false numbering={"num_id":"0"}]
+<empty/>
+
+[P111 section=1 table=1 row=5 cell=1 loc=4/5/1/89 indent=@v12 numbering=@v13]
+发现的问题：
+
+[P112 section=1 table=1 row=5 cell=1 loc=4/5/1/90 align="both" widow=false numbering={"num_id":"0"}]
+<empty/>
+
+[P113 section=1 table=1 row=5 cell=1 loc=4/5/1/91 indent=@v12 numbering=@v13]
+自己的修改：
+
+[P114 section=1 table=1 row=5 cell=1 loc=4/5/1/92 indent=@v10 numbering=@v11]
+3个数据或异常场景测试：
+
+[P115 section=1 table=1 row=5 cell=1 loc=4/5/1/93 indent=@v12 numbering=@v13]
+查询无结果：查询无结果会报出提示，不会崩溃报错。
+
+[P116 section=1 table=1 row=5 cell=1 loc=4/5/1/94 align="both" widow=false numbering={"num_id":"0"} special=[{"tag":"w:drawing","location":"/w:document/w:body/w:tbl/w:tr[5]/w:tc/w:p[93]/w:r/w:drawing"}]]
+<empty/>
+
+[P117 section=1 table=1 row=5 cell=1 loc=4/5/1/95 indent=@v12 numbering=@v13]
+数据库连接失败：数据库连接失败时会报出提示，不会莫名其妙崩溃，数据库服务正常且账号密码等相关内容无误即可正常使用系统。
+
+[P118 section=1 table=1 row=5 cell=1 loc=4/5/1/96 align="both" widow=false numbering={"num_id":"0"} special=[{"tag":"w:drawing","location":"/w:document/w:body/w:tbl/w:tr[5]/w:tc/w:p[95]/w:r/w:drawing"}]]
+<empty/>
+
+[P119 section=1 table=1 row=5 cell=1 loc=4/5/1/97 align="both" widow=false numbering={"num_id":"0"} special=[{"tag":"w:drawing","location":"/w:document/w:body/w:tbl/w:tr[5]/w:tc/w:p[96]/w:r/w:drawing"}]]
+<empty/>
+
+[P120 section=1 table=1 row=5 cell=1 loc=4/5/1/98 indent=@v12 numbering=@v13 special=[{"tag":"w:bookmarkStart","attrs":{"w:id":"0","w:name":"_GoBack"},"location":"/w:document/w:body/w:tbl/w:tr[5]/w:tc/w:p[97]/w:bookmarkStart"},{"tag":"w:bookmarkEnd","attrs":{"w:id":"0"},"location":"/w:document/w:body/w:tbl/w:tr[5]/w:tc/w:p[97]/w:bookmarkEnd"}]]
+删除确认：删除时会提示是否确认。
+
+[P121 section=1 table=1 row=5 cell=1 loc=4/5/1/99 numbering={"num_id":"0"} special=[{"tag":"w:drawing","location":"/w:document/w:body/w:tbl/w:tr[5]/w:tc/w:p[98]/w:r/w:drawing"}]]
+<empty/>
+
+[P122 section=1 table=1 row=5 cell=1 loc=4/5/1/100 indent=@v14]
+<empty/>
+
+[P123 section=1 table=1 row=5 cell=1 loc=4/5/1/101 numbering=@v3 style=null]
+Github日志：
+
+[P124 section=1 table=1 row=5 cell=1 loc=4/5/1/102 indent={"left":"480"} style=null]
+提交github上与实验3相关日志
+
+[P125 section=1 table=1 row=5 cell=1 loc=4/5/1/103 numbering=@v3 style=null]
+测试结果：
+
+[P126 section=1 table=1 row=5 cell=1 loc=4/5/1/104 indent={"left":"480"} style=null]
+录制测试视频，以附件形式提交到作业系统。视频应连续演示登录、患者信息查询、新增、修改、删除及界面刷新，并至少演示1个异常或边界场景；应能够看到操作前后数据库或视图数据的变化，同时简要展示Git提交历史。
+
+[P127 section=1 table=1 row=5 cell=1 loc=4/5/1/105 numbering=@v3 style=null]
+实验总结：
+
+[P128 section=1 table=1 row=5 cell=1 loc=4/5/1/106 indent={"left":"480"} style=null]
+出错分析，如何解决的，本次实验总结。结合AI辅助开发过程，说明AI生成的数据库访问或View/Model代码如何被验证，重点总结数据一致性、异常处理和自己完成的修改。
+
+[P129 section=1 table=1 row=5 cell=1 loc=4/5/1/107 indent={"left":"480"} style=null]
+<empty/>
+
+[P130 section=1 table=1 row=5 cell=1 loc=4/5/1/108 indent={"left":"480"} style=null]
+<empty/>
+
+[P131 section=1 table=1 row=5 cell=1 loc=4/5/1/109 indent={"left":"480"} style=null]
+<empty/>
+
+[P132 section=1 table=1 row=5 cell=1 loc=4/5/1/110 indent={"left":"480"} style=null]
+<empty/>
+
+[P133 section=1 table=1 row=5 cell=1 loc=4/5/1/111 indent={"left":"480"} style=null]
+<empty/>
+
+[P134 section=1 table=1 row=5 cell=1 loc=4/5/1/112 indent={"left":"480"} style=null]
+<empty/>
+
+[P135 section=1 table=1 row=5 cell=1 loc=4/5/1/113 indent={"left":"480"} style=null]
+<empty/>
+
+[P136 section=1 table=1 row=5 cell=1 loc=4/5/1/114 indent={"left":"480"} style=null]
+<empty/>
+
+[P137 section=1 table=1 row=5 cell=1 loc=4/5/1/115 indent={"left":"480"} style=null]
+<empty/>
+
+[P138 section=1 table=1 row=5 cell=1 loc=4/5/1/116 indent={"left":"480"} style=null]
+<empty/>
+
+[P139 section=1 table=1 row=5 cell=1 loc=4/5/1/117 indent={"left":"480"} style=null]
+<empty/>
+
+[P140 section=1 table=1 row=5 cell=1 loc=4/5/1/118 indent={"left":"480"} style=null]
+<empty/>
+
+[P141 section=1 table=1 row=5 cell=1 loc=4/5/1/119 indent={"left":"480"} style=null]
+<empty/>
+
+[P142 section=1 table=1 row=5 cell=1 loc=4/5/1/120 indent={"left":"480"} style=null]
+<empty/>
+
+[P143 section=1 table=1 row=5 cell=1 loc=4/5/1/121 indent={"left":"480"} style=null]
+<empty/>
+
+[P144 section=1 table=1 row=5 cell=1 loc=4/5/1/122 indent={"left":"480"} style=null]
+<empty/>
+
+[P145 section=1 table=1 row=5 cell=1 loc=4/5/1/123 indent={"left":"480"} style=null]
+<empty/>
+
+[P146 section=1 table=1 row=5 cell=1 loc=4/5/1/124 indent={"left":"480"} style=null]
+<empty/>
+
+[P147 section=1 table=1 row=5 cell=1 loc=4/5/1/125 indent={"left":"480"} style=null]
+<empty/>
+
+[P148 section=1 table=1 row=5 cell=1 loc=4/5/1/126 indent={"left":"480"} style=null]
+<empty/>
+
+[P149 section=1 loc=5 style=null spacing=null]
+<empty/>
